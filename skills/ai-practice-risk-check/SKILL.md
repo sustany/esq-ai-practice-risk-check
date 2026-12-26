@@ -11,15 +11,11 @@ description: >
 argument-hint: "[optional: an ethics topic such as 'confidentiality', or leave blank to run the check]"
 ---
 
-# /ai-practice-risk-check
+# ai-practice-risk-check
 
 This skill uses the ESQ Risk Check connector (`esq-risk-check`) and its three tools:
 `get_risk_check_questions`, `score_ai_practice_risk` and `explain_ai_ethics_duties`.
 The `check_citations` tool mentioned below comes from the EsqHarness connector (`esqharness`) in the same plugin.
-
-## Load context
-
-Optional: `~/.claude/plugins/config/esq-copilot/esq-ai-practice-risk-check/CLAUDE.md` for the practice setting. The check runs the same way without it.
 
 ## If the tools are missing
 
