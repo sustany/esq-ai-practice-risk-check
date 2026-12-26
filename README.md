@@ -1,6 +1,6 @@
 # ESQ CoPilot AI Practice Risk Check
 
-A free AI practice risk check for U.S. lawyers and law firms, inside Claude, with citation, quotation and court-rule checks. From ESQ CoPilot. Built to the same layout and conventions as Anthropic's open-source Claude for Legal plugins (skills, a practice-profile template, shared guardrails, and a reviewer note on every legal draft).
+A free AI practice risk check for U.S. lawyers and law firms, inside Claude, with citation, quotation and court-rule checks. From ESQ CoPilot. Built to the same layout and conventions as Anthropic's open-source Claude for Legal plugins (skills, shared guardrails, and a reviewer note on every legal draft).
 
 Every output is a draft for attorney review. This is not legal advice.
 
@@ -14,21 +14,6 @@ Every output is a draft for attorney review. This is not legal advice.
 | `check-before-filing` | Looks up every case citation in a draft in the CourtListener case-law database and searches each quotation in the opinion text. "Found" means the case exists, not that it says what the draft claims. Statutes and rules are not checked. |
 | `court-ai-rules` | Court rules, ethics guidance and judges' standing orders on AI for a U.S. court, each with its source and a label saying how it was checked, plus a draft AI-use disclosure for the attorney to adapt. |
 | `firm-ai-rules` | Loads the firm's own AI use policy, for firms that connect with their personal EsqHarness link. |
-| `cold-start-interview` | Optional setup: practice setting, licensed states and usual courts, used only as defaults. |
-
-## Install
-
-Install "ESQ CoPilot AI Practice Risk Check" from the Claude plugin directory, or in Claude Code run:
-
-```
-/plugin marketplace add sustany/esq-ai-practice-risk-check
-```
-
-then install it from the esq-copilot marketplace.
-
-## Practice profile
-
-Setup is optional. If you run the `cold-start-interview` skill, your answers are saved on your own computer at `~/.claude/plugins/config/esq-copilot/esq-ai-practice-risk-check/CLAUDE.md`. If you already use Anthropic's Claude for Legal plugins, the interview offers the practice setting and jurisdictions from your existing `company-profile.md` and never changes that file.
 
 ## What this plugin sends and runs
 
