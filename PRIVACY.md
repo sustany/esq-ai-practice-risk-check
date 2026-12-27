@@ -1,24 +1,8 @@
-# Privacy notice: ESQ CoPilot AI Practice Risk Check for Claude
+# Privacy notice: ALCBar AI Practice Risk Check
 
-Effective November 15, 2026
+Effective October 9, 2026
 
-This notice covers the ESQ CoPilot AI Practice Risk Check plugin for Claude and its two servers: EsqHarness (https://mcp.esqcopilot.com/harness) and the ESQ AI Practice Risk Check (https://mcp.esqcopilot.com/mcp). Both are operated by ESQ CoPilot (Digital Crossings Inc). The ESQ CoPilot privacy policy (https://esqcopilot.com/privacy.html) also applies.
-
-## EsqHarness: what it receives
-
-- The draft text you ask Claude to check for citations and quotations.
-- A court name and judge name, and for a disclosure draft the details you give (attorney name, document title, AI tool used, how it was used).
-
-## EsqHarness: what happens to it
-
-- Citations and short phrases from quotations are sent to CourtListener (https://www.courtlistener.com, run by Free Law Project) to look them up.
-- Through this plugin, nothing is saved: the result goes back to Claude and the text is discarded. The plugin sends no firm code.
-- Firms with an EsqHarness account can instead connect Claude with the personal connector link from their welcome email. With that link, each check result (the citations and quotations checked and their statuses, plus the label you gave) is saved to that firm's EsqHarness record, so the firm can show its monthly record. The full draft text is not saved. To ask about or delete a firm's records, email notices@esqcopilot.com.
-- Nothing is sold, and nothing is used for advertising.
-
-Remove client names and other identifying details the task does not need before asking for a check.
-
-# ESQ AI Practice Risk Check
+This notice covers the ALCBar AI Practice Risk Check plugin and its server at https://mcp.alcbar.com/mcp.
 
 ## What the server receives
 
@@ -35,12 +19,12 @@ The server runs on a virtual private server hosted by Hostinger. Like any intern
 
 ## Your AI assistant
 
-Your conversation with Claude, ChatGPT or another assistant is handled by that company under its own privacy policy. ESQ CoPilot does not receive your conversation.
+Your conversation with Claude, ChatGPT or another assistant is handled by that company under its own privacy policy. ALCBar does not receive your conversation.
 
-## The Save your report link
+## The full report link
 
-The result ends with one link, "Save your report", to https://esqcopilot.com/save-report.html. The link carries your 12 answer letters (a, b or c) so the page can show the same score, plus labels (utm_source=claude) that say the visit came from this plugin. It carries no name, email, firm or other personal detail. Nothing is sent unless you open the link. On that page, your name, email, state, bar number, answers and scores are kept only if you choose to save the report, under the ESQ CoPilot privacy policy (https://esqcopilot.com/privacy.html).
+The result includes a link to https://alcbar.com/ai-practice-risk-score.html. If you open it, the ALCBar.com website privacy policy applies.
 
 ## Contact
 
-Questions: notices@esqcopilot.com
+Questions: chris@alcbar.com

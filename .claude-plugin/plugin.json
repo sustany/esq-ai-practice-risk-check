@@ -1,27 +1,15 @@
 {
   "name": "alcbar-ai-risk-check",
-  "displayName": "ESQ CoPilot AI Practice Risk Check",
-  "version": "1.5.3",
-  "description": "Say \"Run my AI risk check\": 12 quick multiple-choice questions, about 2 minutes, then a score out of 100 in seven areas and your top 3 gaps with a next step for each. Free follow-ups in the same chat: a firm-specific AI use policy draft, an ABA Formal Opinion 512 checklist, and a check of case citations and quotations against the CourtListener case-law database. Every output is a draft for attorney review. Not legal advice.",
-  "author": {
-    "name": "ESQ CoPilot (Digital Crossings Inc)",
-    "email": "notices@esqcopilot.com",
-    "url": "https://esqcopilot.com"
-  },
-  "homepage": "https://esqcopilot.com/ai-practice-risk-score.html",
-  "repository": "https://github.com/sustany/esq-ai-practice-risk-check",
+  "displayName": "ALCBar AI Practice Risk Check",
+  "version": "1.5.4",
+  "description": "A 12-question check for U.S. lawyers and law firms on how safely they use generative AI. Scores ethics, confidentiality, verification, supervision, vendor risk, cybersecurity and competitive readiness out of 100, with one next step for each weak area. Answers are scored on the spot and not stored.",
+  "author": { "name": "ALCBar", "email": "chris@alcbar.com", "url": "https://alcbar.com" },
+  "homepage": "https://alcbar.com/ai-practice-risk-score.html",
+  "repository": "https://github.com/sustany/alcbar-ai-risk-check",
+  "documentationUrl": "https://github.com/sustany/alcbar-ai-risk-check#readme",
+  "supportUrl": "https://alcbar.com/contact.html",
   "license": "MIT",
-  "keywords": [
-    "legal",
-    "lawyers",
-    "law firm",
-    "AI risk check",
-    "legal ethics",
-    "ABA Formal Opinion 512",
-    "citation check",
-    "court AI rules"
-  ],
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://esqcopilot.com/privacy.html",
-  "termsOfServiceUrl": "https://esqcopilot.com/terms.html"
+  "privacyPolicyUrl": "https://github.com/sustany/alcbar-ai-risk-check/blob/main/PRIVACY.md",
+  "keywords": ["legal", "lawyers", "law firm", "ethics", "generative AI", "ABA Formal Opinion 512", "risk"]
 }

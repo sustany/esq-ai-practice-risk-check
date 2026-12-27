@@ -1,33 +1,29 @@
-# ESQ CoPilot AI Practice Risk Check
+# ALCBar AI Practice Risk Check
 
-A free AI practice risk check for U.S. lawyers and law firms, inside Claude, with citation, quotation and court-rule checks. From ESQ CoPilot. Built to the same layout and conventions as Anthropic's open-source Claude for Legal plugins (skills, shared guardrails, and a reviewer note on every legal draft).
+A short self-check for U.S. lawyers and law firms on how safely they use generative AI, from ALCBar.
 
-Every output is a draft for attorney review. This is not legal advice.
+## What it does
 
-## Skills
+Claude asks 12 multiple-choice questions, about 4 minutes in total, then scores the answers out of 100 (higher is better). The result shows seven areas: ethics, confidentiality, verification, supervision, vendor risk, cybersecurity and competitive readiness. It names the three weakest areas with one practical next step each and links to the full report on ALCBar.com.
 
-| Skill | What it does |
-|---|---|
-| `ai-practice-risk-check` | Say "Run my AI risk check" (or the `run-my-ai-risk-check` command). 12 quick questions (about 2 minutes), a score out of 100 in seven areas, your top 3 gaps with a next step for each, and summaries of the ethics duties in ABA Formal Opinion 512 (July 29, 2024). Answers are not stored. The result ends with one "Save your report" link to esqcopilot.com. |
-| `ai-use-policy-draft` | A firm-specific AI use policy draft built from the risk check answers and the Opinion 512 duty summaries, for attorney review. |
-| `aba-512-checklist` | An ABA Formal Opinion 512 checklist, each item marked done, partly or open from the risk check answers. |
-| `check-before-filing` | Looks up every case citation in a draft in the CourtListener case-law database and searches each quotation in the opinion text. "Found" means the case exists, not that it says what the draft claims. Statutes and rules are not checked. |
-| `court-ai-rules` | Court rules, ethics guidance and judges' standing orders on AI for a U.S. court, each with its source and a label saying how it was checked, plus a draft AI-use disclosure for the attorney to adapt. |
-| `firm-ai-rules` | Loads the firm's own AI use policy, for firms that connect with their personal EsqHarness link. |
+Claude can also give a short, general summary of the ethics duties covered by ABA Formal Opinion 512 (July 29, 2024): competence, confidentiality, communication, candor, supervision and fees.
 
-## What this plugin sends and runs
+## How to use it
 
-Nothing runs on your computer. The plugin connects Claude to two remote servers operated by ESQ CoPilot (Digital Crossings Inc):
+Ask Claude something like:
 
-- `https://mcp.esqcopilot.com/mcp` (Risk Check): receives only the 12 letter answers or the ethics topic, and stores nothing.
-- `https://mcp.esqcopilot.com/harness` (EsqHarness): receives the draft text you ask it to check, or the court and judge name. It sends the citations and short quotation phrases to CourtListener (https://www.courtlistener.com) to look them up. Through this plugin nothing is saved.
+- "Run the ALCBar AI practice risk check for my firm."
+- "How safely is my law firm using AI?"
+- "What does ABA Formal Opinion 512 say about confidentiality?"
 
-Claude never sends your chat history, files or memory. Remove client names and other identifying details the task does not need before asking for a check.
+## Data
 
-## Privacy and terms
+The plugin connects to the ALCBar Risk Check server at https://mcp.alcbar.com/mcp. It sends only your 12 letter answers (a, b or c) or the ethics topic you ask about. The server scores the answers and returns the result. It stores nothing, needs no account or sign-in, and does not ask for client or matter information. See the full [privacy notice](PRIVACY.md).
 
-Plugin privacy notice: [PRIVACY.md](PRIVACY.md). Privacy policy: https://esqcopilot.com/privacy.html. Terms: https://esqcopilot.com/terms.html.
+## Important
 
-## Support
+This is general education about practice management. It is not legal advice and does not create an attorney-client relationship. It does not decide whether you comply with any rule. ABA opinions are not binding; check your own jurisdiction's rules and guidance.
 
-https://esqcopilot.com/contact.html, notices@esqcopilot.com. ESQ CoPilot is operated by Digital Crossings Inc, 92 Corporate Park, Ste C #1083, Irvine, CA 92606.
+## Contact
+
+ALCBar, https://alcbar.com, chris@alcbar.com
