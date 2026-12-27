@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "esq-copilot",
-  "description": "The ESQ CoPilot AI Practice Risk Check for U.S. lawyers, with citation and quotation checks and court AI rules.",
+  "description": "The ALCBar AI Practice Risk Check for U.S. lawyers and law firms.",
   "owner": {
     "name": "ESQ CoPilot (Digital Crossings Inc)",
     "email": "notices@esqcopilot.com"
@@ -9,17 +9,17 @@
   "plugins": [
     {
       "name": "alcbar-ai-risk-check",
-      "displayName": "ESQ CoPilot AI Practice Risk Check",
+      "displayName": "ALCBar AI Practice Risk Check",
       "source": "./",
-      "description": "Say \"Run my AI risk check\": 12 quick multiple-choice questions, about 2 minutes, then a score out of 100 in seven areas and your top 3 gaps with a next step for each. Free follow-ups in the same chat: a firm-specific AI use policy draft, an ABA Formal Opinion 512 checklist, and a check of case citations and quotations against the CourtListener case-law database. Every output is a draft for attorney review. Not legal advice.",
+      "description": "A 12-question check for U.S. lawyers and law firms on how safely they use generative AI. Scores ethics, confidentiality, verification, supervision, vendor risk, cybersecurity and competitive readiness out of 100, with one next step for each weak area. Answers are scored on the spot and not stored.",
       "author": {
-        "name": "ESQ CoPilot (Digital Crossings Inc)",
-        "email": "notices@esqcopilot.com",
-        "url": "https://esqcopilot.com"
+        "name": "ALCBar",
+        "email": "chris@alcbar.com",
+        "url": "https://alcbar.com"
       },
       "category": "productivity",
-      "homepage": "https://esqcopilot.com/ai-practice-risk-score.html",
-      "version": "1.5.3"
+      "homepage": "https://alcbar.com/ai-practice-risk-score.html",
+      "version": "1.5.4"
     }
   ]
 }
